@@ -12,6 +12,7 @@ Much of the code was modified by Tim Bird, but there are still many copyrightabl
 in the game, such as the text used for the games, many variable names, the overall structure.
 
 # Issue
+== Desired new license
 I (Tim) would like to change the license to a more permissive license, such as MIT or BSD-0.
 
 It is worth re-writing the game from scratch to do this?
@@ -19,7 +20,7 @@ It is worth re-writing the game from scratch to do this?
 Clearly, once I start accepting contributions from other parties, under the CC-BY-SA-4.0 license,
 it will be more difficult to change the license.  I would need authorization from all parties to do this.
 
-## simpler solution
+## Possible Simpler solution
 A simpler solution (than a rewrite) might be to get permission from Axel1212 to re-license the code.
 This would need to be done before accepting any contributions from additional developers.
 
