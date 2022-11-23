@@ -12,7 +12,7 @@ Much of the code was modified by Tim Bird, but there are still many copyrightabl
 in the game, such as the text used for the games, many variable names, the overall structure.
 
 # Issue
-== Desired new license
+## Desired new license
 I (Tim) would like to change the license to a more permissive license, such as MIT or BSD-0.
 
 It is worth re-writing the game from scratch to do this?
