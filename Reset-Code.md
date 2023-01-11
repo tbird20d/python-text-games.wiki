@@ -12,7 +12,7 @@ commits and status for the next class:
 * git checkout master
 * git reset --hard origin/master
 
-# original issues
+# Reopening closed (original) issues
 The following are the original issues for the project.
 You can re-open these issues, if you'd like:
 
