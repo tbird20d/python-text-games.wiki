@@ -1,3 +1,5 @@
+# Resetting the code
+
 Here are the steps to save the class data, and reset the master branch to the starting
 commits and status for the next class:
 
